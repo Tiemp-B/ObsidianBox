@@ -34,5 +34,7 @@ sudo dnf install rust
 
 ### Arch Linux
 sudo pacman -S rust
+
+### SUSe
 ```
 
