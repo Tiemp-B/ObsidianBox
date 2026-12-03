@@ -16,6 +16,6 @@ sudo dnf install rust
 sudo pacman -S rust
 
 ### SUSE
-
+sudo zypper install rust cargo
 ```
 
