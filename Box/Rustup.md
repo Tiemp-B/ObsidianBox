@@ -57,7 +57,7 @@ sudo zypper install rust cargo
 
 ---
 
-<aside>버전 관리</aside>
+<aside>명령어</aside>
 
 ```sh
 # 기본 버전 변경
@@ -72,9 +72,8 @@ rustup update
 
 # 지정 도구 설치
 rustup component add 도구명
-
-# 
 ```
+
 
 ---
 

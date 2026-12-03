@@ -35,8 +35,7 @@
               "title": "Rustup"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,10 +231,10 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "d93ef99b2561c01e",
+  "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
-    "학습일지/Rust/기초 문법/Rust의 개발환경.md",
     "Box/Rustup.md",
+    "학습일지/Rust/기초 문법/Rust의 개발환경.md",
     "학습일지/Rust/Rust.md",
     "Box/Untitled.md",
     "학습일지/Rust/기초 문법/기초 문법.md",
