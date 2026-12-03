@@ -1,5 +1,4 @@
 ---
-Rust: " "
 cssclasses: cornell-note
 tags:
 ---
