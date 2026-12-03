@@ -29,7 +29,7 @@ curl --proto '=https' ==tlsv1.2 -sSf https://sh.rustup.rs | sh
 ### Debian
 sudo apt install rustc cargo
 
-### Fedora
+### Fedora/RHEL/CentOS
 sudo dnf install rust
 
 ### Arch Linux
