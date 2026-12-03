@@ -59,7 +59,14 @@ sudo zypper install rust cargo
 
 <aside>버전 관리</aside>
 
+```sh
+# 기본 버전 변경
+rustup default beta
 
+# 특정 프로젝트에 버전 지정
+# 해당 프로젝트 경로로 이동 후
+rustup override set 
+```
 
 ---
 
