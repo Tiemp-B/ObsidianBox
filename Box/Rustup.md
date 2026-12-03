@@ -57,9 +57,9 @@ sudo zypper install rust cargo
 
 ---
 
-<aside>문단 2 제목</aside>
+<aside>버전 관리</aside>
 
-문단 2 설명
+
 
 ---
 
