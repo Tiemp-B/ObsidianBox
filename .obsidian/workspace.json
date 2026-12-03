@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Box/네트워크 토폴로지(Network Topology).md",
+                "file": "학습일지/2026-01/2026-01-28/1. 버츄얼 박스 생성.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "네트워크 토폴로지(Network Topology)"
+              "title": "1. 버츄얼 박스 생성"
             }
           }
         ]
@@ -211,20 +211,26 @@
       "obsidian-git:Open Git source control": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false
     }
   },
   "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
+    "학습일지/2026-01/2026-01.md",
+    "학습일지/05_제출본.md",
+    "학습일지/2026-02/2026-02-09.md",
+    "학습일지/학습일지.md",
+    "Box/네트워크 토폴로지(Network Topology).md",
     "Box/네트워크 토폴로지.excalidraw.md",
     "Developer/통신/직렬 통신/RS-422.md",
     "Developer/통신/직렬 통신/RS-422 1대N 차동.excalidraw.md",
     "Developer/통신/직렬 통신/RS-485.md",
     "Developer/통신/직렬 통신/RS-485 버스.excalidraw.md",
     "Developer/통신/직렬 통신/RS-485 버스 (시험).excalidraw.md",
-    "학습일지/05_제출본.md",
     "Developer/통신/직렬 통신/직렬 통신.md",
-    "Box/네트워크 토폴로지(Network Topology).md",
     "Box/종단 저항(Termination Resistor).md",
     "Developer/통신/병렬 통신/병렬 통신.md",
     "Developer/통신/통신환경.md",
@@ -239,9 +245,6 @@
     "Box/보드레이트와 비트레이트(Baud Rate·Bit Rate).md",
     "Box/임피던스 매칭(Impedance Matching).md",
     "Box/신호 반사(Signal Reflection).md",
-    "Box/차동 신호(Differential Signaling).md",
-    "지식창고/지식창고.md",
-    "개발자 뉴스/개발자 뉴스.md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
