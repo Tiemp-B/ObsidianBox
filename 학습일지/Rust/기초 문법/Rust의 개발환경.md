@@ -9,5 +9,6 @@ Rust의 공식 설치 도구 **[[Rustup]]** 을 사용하여 설치한다.
 curl --proto '=https' ==tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 ## 1.2 macOS
+mac에서도 터미널에 윈도우와 동일 명령어를 통해 설치가 가능하다.
 
 
