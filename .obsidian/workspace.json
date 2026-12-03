@@ -22,13 +22,27 @@
             }
           },
           {
+            "id": "3283f3858e4d37a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Box/Rustup.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rustup"
+            }
+          },
+          {
             "id": "d93ef99b2561c01e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Box/Cargo.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -233,8 +247,8 @@
   },
   "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
-    "Box/Cargo.md",
     "Box/Rustup.md",
+    "Box/Cargo.md",
     "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "Box/Box.md",
     "학습일지/Rust/Rust.md",
