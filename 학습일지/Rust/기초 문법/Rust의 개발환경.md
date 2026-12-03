@@ -7,12 +7,16 @@ Rust의 공식 설치 도구 **[[Rustup]]** 을 사용하여 설치한다.
 # 2. Rustup
 ## 2.1 버전 관리
 ### 2.1.1 관리 항목
-- toolchain (버전 채널)
-- 컴포넌트 (툴체인에 포함되는 도구)
-    - rustc (Rust 컴파일러)
-    - Cargo (패키지 관리자)
-    - rust-std (Rust 표준 라이브러)
+- toolchain : 버전, 채널
+- 컴포넌트 : 툴체인에 포함되는 도구
+    - rustc : Rust 컴파일러
+    - Cargo : 패키지 관리자
+    - rust-std : Rust 표준 라이브러)
+    - rust-docs : 오프라인 문서
+    - rustfmt 코드 자동 정렬
+    - clippy rust용 린터
+    - rust-analyzer : IDE 언어 서버
 - 타깃 (크로스 컴파일용 표준 라이브러리)
 - 프로필 (처음 설치할 컴포넌트 묶음)
 - 폴더별 툴체인 지정
-- rustup
+- rustup 자체
