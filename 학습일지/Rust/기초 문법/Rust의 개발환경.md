@@ -10,5 +10,6 @@ Rust의 공식 설치 도구 **[[Rustup]]** 을 사용하여 설치한다.
 - rustc (Rust 컴파일러)
 - Cargo (패키지 관리자)
 - Rust 표준 라이브러리
-- 
+- stable  
+- 등
 
