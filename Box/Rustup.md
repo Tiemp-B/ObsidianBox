@@ -31,13 +31,13 @@ Homebrew 설치
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-## 3. Linux
-### 1.3.1 bash 명령
+## 3 Linux
+### 3.1 bash 명령
 리눅스 역시 동일한 curl 명령어로 rustup을 설치할 수 있다.
 ```
 curl --proto '=https' ==tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
-### 1.1 리눅스 배포판
+### 3.2 리눅스 배포판
 리눅스 배포판에서
 ```bash
 ### Debian
