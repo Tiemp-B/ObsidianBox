@@ -25,7 +25,9 @@ Homebrew 설치
 curl --proto '=https' ==tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 ### 1.3.2 패키지 관리자
-```
-/
+```bash
+### Debian
+sudo apt install rustc cargo
+
 ```
 
