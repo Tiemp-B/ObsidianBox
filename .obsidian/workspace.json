@@ -11,12 +11,14 @@
             "id": "1e1f5d23d15e1f50",
             "type": "leaf",
             "state": {
-              "type": "mk-space",
+              "type": "markdown",
               "state": {
-                "path": "학습일지/Rust"
+                "file": "학습일지/Rust/기초 문법/Rust의 설치.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Rust"
+              "title": "Rust의 설치"
             }
           }
         ]
@@ -215,8 +217,11 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "ddfb6d7dca55adf8",
+  "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
+    "학습일지/Rust/기초 문법/Rust의 설치.md",
+    "학습일지/Rust/기초 문법/기초 문법.md",
+    "학습일지/Rust/기초 문법",
     "학습일지/Rust/Rust.md",
     "학습일지/Rust",
     "학습일지/2026-01/2026-01.md",
@@ -242,8 +247,6 @@
     "Developer/통신/무선 통신/무선 통신.md",
     "Developer/통신/직렬 통신/RS-232.md",
     "Box/널 모뎀(Null Modem).md",
-    "Box/DTE와 DCE.md",
-    "Box/전이중·반이중(Duplex).md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
@@ -253,7 +256,6 @@
     "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/1. 경로계획 소프트웨어 개발/1. 로봇 공간 및 운동해석/3. 로봇 기구학 해석/2. 순기구학 계산과 특이점.md.tmp.38408.c334bcb2380a",
     "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/1. 경로계획 소프트웨어 개발/1. 로봇 공간 및 운동해석/3. 로봇 기구학 해석/2. 순기구학 계산과 특이점.md.tmp.38408.857576aa0249",
     "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/1. 경로계획 소프트웨어 개발/1. 로봇 공간 및 운동해석/3. 로봇 기구학 해석/2. 순기구학 계산과 특이점.md.tmp.38408.9dd6196e6fa8",
-    "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/1. 경로계획 소프트웨어 개발/1. 로봇 공간 및 운동해석/3. 로봇 기구학 해석/2. 순기구학 계산과 특이점.md.tmp.90092.067f99736e58",
     "images/Pasted image 20260823192528.png",
     "images/Pasted image 20260823183755.png",
     "images/Pasted image 20260822193601.png",
