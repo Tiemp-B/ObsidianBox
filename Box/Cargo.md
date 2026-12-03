@@ -38,7 +38,7 @@ cargo publish          # crates.io에 배포
 
 <aside>핵심 파일·폴더</aside>
 
-- **Cargo.toml**: 패키지 메타데이터·의존성을 적는 매니페스트(설정 파일)
+- **[[Cargo.toml]]**: 패키지 메타데이터·의존성을 적는 매니페스트(설정 파일)
 - **Cargo.lock**: 의존성의 실제 버전을 고정 → 재현 가능한 빌드 보장
 - **src/**: 소스 코드(main.rs·lib.rs), **target/**: 빌드 산출물
 
@@ -52,4 +52,5 @@ cargo publish          # crates.io에 배포
 <aside>관련 노트</aside>
 
 - [[Rustup]] — Cargo를 설치·관리하는 툴체인 관리자
+- [[Cargo.toml]] — Cargo의 매니페스트 파일
 - 사용 맥락: [[1. Rust의 개발 환경]]

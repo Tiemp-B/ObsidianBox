@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Box/Cargo.toml.md",
+                "file": "Box/Cargo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cargo.toml"
+              "title": "Cargo"
             }
           },
           {
@@ -247,8 +247,8 @@
   },
   "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
-    "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "Box/Cargo.toml.md",
+    "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "Box/Rustup.md",
     "Box/Cargo.md",
     "Box/Box.md",
