@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
+                "file": "Box/Cargo.toml.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Rust의 개발 환경"
+              "title": "Cargo.toml"
             }
           },
           {
@@ -247,9 +247,10 @@
   },
   "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
+    "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
+    "Box/Cargo.toml.md",
     "Box/Rustup.md",
     "Box/Cargo.md",
-    "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "Box/Box.md",
     "학습일지/Rust/Rust.md",
     "Box/Untitled.md",
@@ -274,7 +275,6 @@
     "Developer/통신/병렬 통신/병렬 통신.md",
     "Developer/통신/통신환경.md",
     "Box/스큐(Skew).md",
-    "Developer/통신/통신.md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
