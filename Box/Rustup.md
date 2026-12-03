@@ -64,8 +64,10 @@ sudo zypper install rust cargo
 rustup default beta
 
 # 특정 프로젝트에 버전 지정
-# 해당 프로젝트 경로로 이동 후
-rustup override set 
+cd 프로젝트경로
+rustup override set 버전명
+
+# 
 ```
 
 ---
