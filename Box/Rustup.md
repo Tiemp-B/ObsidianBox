@@ -67,7 +67,12 @@ rustup default beta
 cd 프로젝트경로
 rustup override set 버전명
 
-# 
+# stable, beta, nighly 버전 업데이트
+rustup update
+
+# 지정 도구 설치
+rustup component add 도구명
+
 ```
 
 ---
