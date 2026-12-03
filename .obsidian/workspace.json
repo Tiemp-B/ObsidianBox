@@ -34,8 +34,19 @@
               "icon": "lucide-file",
               "title": "Rustup"
             }
+          },
+          {
+            "id": "4c5e01bec31401ae",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "새 탭"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -231,11 +242,11 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "1e1f5d23d15e1f50",
+  "active": "4c5e01bec31401ae",
   "lastOpenFiles": [
+    "학습일지/Rust/기초 문법/Rust의 개발환경.md",
     "Box/Rustup.md",
     "학습일지/Rust/Rust.md",
-    "학습일지/Rust/기초 문법/Rust의 개발환경.md",
     "Box/Untitled.md",
     "학습일지/Rust/기초 문법/기초 문법.md",
     "학습일지/Rust/기초 문법",
