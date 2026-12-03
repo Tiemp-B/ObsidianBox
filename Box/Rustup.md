@@ -1,6 +1,7 @@
 ---
 cssclasses: cornell-note
 tags:
+  - rust
 ---
 
 # Summary
