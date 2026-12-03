@@ -13,8 +13,8 @@ mac에서도 터미널에 윈도우와 동일 명령어를 통해 설치가 가�
 ```
 curl --proto '=https' ==tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
-또 다른 방법으로는 Homebrew를 통해 설치가 가능하다.
+또 다른 방법으로는 Homebrew(패키지 관리 애플리케이션)를 통해 설치가 가능하다.
 Homebrew 설치
 ```
-/bin/bash -c "$(curl -f)$"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
