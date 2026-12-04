@@ -29,7 +29,7 @@
               "state": {
                 "file": "Box/Cargo.toml.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "Cargo.toml"
@@ -43,14 +43,13 @@
               "state": {
                 "file": "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "1. Rust의 개발 환경"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -246,12 +245,12 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "d93ef99b2561c01e",
+  "active": "3283f3858e4d37a7",
   "lastOpenFiles": [
-    "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
-    "학습일지/Rust/기초 문법/기초 문법.md",
     "Box/Cargo.toml.md",
     "학습일지/Rust/기초 문법/2. 변수와 상수.md",
+    "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
+    "학습일지/Rust/기초 문법/기초 문법.md",
     "Box/Rustup.md",
     "Box/Cargo.md",
     "Developer/Linux/명령어/ss.md",
