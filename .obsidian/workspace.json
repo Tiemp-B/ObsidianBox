@@ -11,10 +11,14 @@
             "id": "1e1f5d23d15e1f50",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
+              "type": "markdown",
+              "state": {
+                "file": "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. Rust의 개발 환경"
             }
           },
           {
@@ -243,11 +247,11 @@
   },
   "active": "1e1f5d23d15e1f50",
   "lastOpenFiles": [
-    "Developer/Linux/명령어/ss.md",
-    "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/3. 로봇 액추에이터 제어 소프트웨어 개발/3. 로봇 액추에이터 제어기 소프트웨어 구조 설계/3. 제어기 게인 설정/3. 제어기 게인 설정.md",
+    "Box/Cargo.toml.md",
     "Box/Cargo.md",
     "Box/Rustup.md",
-    "Box/Cargo.toml.md",
+    "Developer/Linux/명령어/ss.md",
+    "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/3. 로봇 액추에이터 제어 소프트웨어 개발/3. 로봇 액추에이터 제어기 소프트웨어 구조 설계/3. 제어기 게인 설정/3. 제어기 게인 설정.md",
     "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "Box/Box.md",
     "학습일지/Rust/Rust.md",
