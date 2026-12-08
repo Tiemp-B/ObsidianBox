@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "학습일지/Rust/기초 문법/2. 변수와 상수.md",
+                "file": "학습일지/Rust/기초 문법/3. 함수 정의와 호출.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. 변수와 상수"
+              "title": "3. 함수 정의와 호출"
             }
           },
           {
@@ -247,8 +247,9 @@
   },
   "active": "3283f3858e4d37a7",
   "lastOpenFiles": [
-    "Box/Cargo.toml.md",
     "학습일지/Rust/기초 문법/2. 변수와 상수.md",
+    "학습일지/Rust/기초 문법/3. 함수 정의와 호출.md",
+    "Box/Cargo.toml.md",
     "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "학습일지/Rust/기초 문법/기초 문법.md",
     "Box/Rustup.md",
@@ -274,7 +275,6 @@
     "Developer/통신/직렬 통신/RS-485 버스.excalidraw.md",
     "Developer/통신/직렬 통신/RS-485 버스 (시험).excalidraw.md",
     "Developer/통신/직렬 통신/직렬 통신.md",
-    "Box/종단 저항(Termination Resistor).md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
