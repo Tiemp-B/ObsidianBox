@@ -15,7 +15,7 @@
               "state": {
                 "file": "학습일지/Rust/기초 문법/3. 함수 정의와 호출.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "3. 함수 정의와 호출"
