@@ -103,7 +103,7 @@
             }
           },
           {
-            "id": "f349e19fa8bebbb1",
+            "id": "e3fd80c2efe8457e",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -239,10 +239,7 @@
       "obsidian-git:Open Git source control": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "templater-obsidian:Templater": false,
-      "smart-connections:Smart Connections: Open random connection": false,
-      "smart-connections:Smart Connections: Open connections view": false,
-      "smart-connections:Toggle Footer Connections": false
+      "templater-obsidian:Templater": false
     }
   },
   "active": "3283f3858e4d37a7",
