@@ -11,12 +11,17 @@
             "id": "4ba72b244f1a499b",
             "type": "leaf",
             "state": {
-              "type": "mk-space",
+              "type": "markdown",
               "state": {
-                "path": "Games"
+                "file": "images/cpu-structure.svg.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Games"
+              "title": "cpu-structure.svg"
             }
           },
           {
@@ -243,10 +248,11 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "4c98df59beb45928",
+  "active": "4ba72b244f1a499b",
   "lastOpenFiles": [
-    "images/_cc_test.svg.md",
     "Games/Games.md",
+    "images/cpu-structure.svg.md",
+    "images/_cc_test.svg.md",
     "학습일지/학습일지.md",
     "Developer/전자기학/1. Vector Analysis.md",
     "학습일지/전자기학/1. Vector Analysis.md",
@@ -276,7 +282,6 @@
     "학습일지/05_제출본.md",
     "학습일지/2026-02/2026-02-09.md",
     "Box/네트워크 토폴로지(Network Topology).md",
-    "Box/네트워크 토폴로지.excalidraw.md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
