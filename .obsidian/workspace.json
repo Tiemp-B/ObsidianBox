@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Developer/제어 시스템 공학/1. 서론.md",
+                "file": "Developer/전자기학/1. Vector Analysis.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1. 서론"
+              "title": "1. Vector Analysis"
             }
           },
           {
@@ -268,10 +268,14 @@
   },
   "active": "4ba72b244f1a499b",
   "lastOpenFiles": [
+    "학습일지/전자기학/1. Vector Analysis.md",
+    "Developer/전자기학/1. Vector Analysis.md",
+    "Developer/전자기학",
+    "학습일지/2026-12/2026-12-26.md",
     "Developer/제어 시스템 공학/1. 서론.md",
+    "학습일지/2026-12",
     "Developer/제어 시스템 공학",
     "학습일지/Rust/기초 문법/3. 함수 정의와 호출.md",
-    "학습일지/전자기학/1. Vector Analysis.md",
     "학습일지/전자기학",
     "학습일지/Rust/기초 문법/1. Rust의 개발 환경.md",
     "학습일지/Rust/기초 문법/2. 변수와 상수.md",
@@ -296,15 +300,11 @@
     "Box/네트워크 토폴로지.excalidraw.md",
     "Developer/통신/직렬 통신/RS-422.md",
     "Developer/통신/직렬 통신/RS-422 1대N 차동.excalidraw.md",
-    "Developer/통신/직렬 통신/RS-485.md",
-    "Developer/통신/직렬 통신/RS-485 버스.excalidraw.md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
     "Developer/통신",
     "images/Pasted image 20260831162954.png",
-    "지식창고/Box/야코비안(Jacobian).md.tmp.22232.25aa4903ef39",
-    "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/1. 경로계획 소프트웨어 개발/1. 로봇 공간 및 운동해석/3. 로봇 기구학 해석/2. 순기구학 계산과 특이점.md.tmp.38408.c334bcb2380a",
     "images/Pasted image 20260823192528.png",
     "images/Pasted image 20260823183755.png",
     "images/Pasted image 20260822193601.png",
