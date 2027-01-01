@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "images/linear-regulator.svg.md",
+                "file": "Developer/CS/04. 컴퓨터 구조/02. 컴퓨터/CPU 기본 개념.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "linear-regulator.svg"
+              "title": "CPU 기본 개념"
             }
           },
           {
@@ -250,8 +250,11 @@
   },
   "active": "4ba72b244f1a499b",
   "lastOpenFiles": [
-    "images/cpu-peripherals.svg.md",
+    "images/clock-distribution.svg.md",
+    "Developer/CS/04. 컴퓨터 구조/02. 컴퓨터/CPU 기본 개념.md",
+    "images/pierce-oscillator.svg.md",
     "images/linear-regulator.svg.md",
+    "images/cpu-peripherals.svg.md",
     "images/build-flow.svg.md",
     "images/cpu-pipeline.svg.md",
     "images/cpu-structure.svg.md",
@@ -277,11 +280,8 @@
     "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/3. 로봇 액추에이터 제어 소프트웨어 개발/3. 로봇 액추에이터 제어기 소프트웨어 구조 설계/3. 제어기 게인 설정/3. 제어기 게인 설정.md",
     "Box/Box.md",
     "학습일지/Rust/Rust.md",
-    "Box/Untitled.md",
     "학습일지/Rust/기초 문법",
     "학습일지/Rust",
-    "학습일지/2026-01/2026-01.md",
-    "학습일지/Untitled.md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
