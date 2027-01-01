@@ -11,17 +11,12 @@
             "id": "4ba72b244f1a499b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "mk-space",
               "state": {
-                "file": "Developer/전자기학/1. Vector Analysis.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "path": "Games"
               },
               "icon": "lucide-file",
-              "title": "1. Vector Analysis"
+              "title": "Games"
             }
           },
           {
@@ -248,10 +243,12 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "4ba72b244f1a499b",
+  "active": "01fb45e290cb661d",
   "lastOpenFiles": [
-    "학습일지/전자기학/1. Vector Analysis.md",
+    "Games/Games.md",
+    "학습일지/학습일지.md",
     "Developer/전자기학/1. Vector Analysis.md",
+    "학습일지/전자기학/1. Vector Analysis.md",
     "Developer/전자기학",
     "학습일지/2026-12/2026-12-26.md",
     "Developer/제어 시스템 공학/1. 서론.md",
@@ -277,11 +274,9 @@
     "학습일지/2026-01/2026-01-28/1. 버츄얼 박스 생성.md",
     "학습일지/05_제출본.md",
     "학습일지/2026-02/2026-02-09.md",
-    "학습일지/학습일지.md",
     "Box/네트워크 토폴로지(Network Topology).md",
     "Box/네트워크 토폴로지.excalidraw.md",
     "Developer/통신/직렬 통신/RS-422.md",
-    "Developer/통신/직렬 통신/RS-422 1대N 차동.excalidraw.md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
