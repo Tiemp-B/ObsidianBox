@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "images/closed-loop-control.svg.md",
+                "file": "Developer/제어 시스템 공학/1. 서론.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "closed-loop-control.svg"
+              "title": "1. 서론"
             }
           },
           {
@@ -250,8 +250,8 @@
   },
   "active": "4ba72b244f1a499b",
   "lastOpenFiles": [
-    "images/open-loop-control.svg.md",
     "images/closed-loop-control.svg.md",
+    "images/open-loop-control.svg.md",
     "학습일지/2026-12/2026-12-27.md",
     "Developer/CS/04. 컴퓨터 구조/02. 컴퓨터/CPU 기본 개념.md",
     "images/clock-distribution.svg.md",
