@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "images/cpu-structure.svg.md",
+                "file": "images/linear-regulator.svg.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "cpu-structure.svg"
+              "title": "linear-regulator.svg"
             }
           },
           {
@@ -250,8 +250,12 @@
   },
   "active": "4ba72b244f1a499b",
   "lastOpenFiles": [
-    "Games/Games.md",
+    "images/cpu-peripherals.svg.md",
+    "images/linear-regulator.svg.md",
+    "images/build-flow.svg.md",
+    "images/cpu-pipeline.svg.md",
     "images/cpu-structure.svg.md",
+    "Games/Games.md",
     "images/_cc_test.svg.md",
     "학습일지/학습일지.md",
     "Developer/전자기학/1. Vector Analysis.md",
@@ -278,10 +282,6 @@
     "학습일지/Rust",
     "학습일지/2026-01/2026-01.md",
     "학습일지/Untitled.md",
-    "학습일지/2026-01/2026-01-28/1. 버츄얼 박스 생성.md",
-    "학습일지/05_제출본.md",
-    "학습일지/2026-02/2026-02-09.md",
-    "Box/네트워크 토폴로지(Network Topology).md",
     "Developer/통신/무선 통신",
     "Developer/통신/병렬 통신",
     "Developer/통신/직렬 통신",
