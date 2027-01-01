@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "학습일지/2026-12/2026-12-27.md",
+                "file": "images/closed-loop-control.svg.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-27"
+              "title": "closed-loop-control.svg"
             }
           },
           {
@@ -250,8 +250,10 @@
   },
   "active": "4ba72b244f1a499b",
   "lastOpenFiles": [
-    "Developer/CS/04. 컴퓨터 구조/02. 컴퓨터/CPU 기본 개념.md",
+    "images/open-loop-control.svg.md",
+    "images/closed-loop-control.svg.md",
     "학습일지/2026-12/2026-12-27.md",
+    "Developer/CS/04. 컴퓨터 구조/02. 컴퓨터/CPU 기본 개념.md",
     "images/clock-distribution.svg.md",
     "images/pierce-oscillator.svg.md",
     "images/linear-regulator.svg.md",
@@ -278,8 +280,6 @@
     "Box/Rustup.md",
     "Box/Cargo.md",
     "Developer/Linux/명령어/ss.md",
-    "지식창고/로봇소프트웨어개발기사/3.모션소프트웨어/3. 로봇 액추에이터 제어 소프트웨어 개발/3. 로봇 액추에이터 제어기 소프트웨어 구조 설계/3. 제어기 게인 설정/3. 제어기 게인 설정.md",
-    "Box/Box.md",
     "학습일지/Rust/기초 문법",
     "학습일지/Rust",
     "Developer/통신/무선 통신",
